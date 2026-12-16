@@ -4,7 +4,11 @@ Projeto de jogo 2D desenvolvido com **Unity** e **C#**, criado para praticar ló
 
 O repositório utiliza a **Unity 2017.4.40f1** e contém diferentes cenas, incluindo fases com inimigos e batalhas contra chefes.
 
-## 🚀 Funcionalidades
+## Estado da versão publicada
+
+A pasta `Assets/` contém seis cenas, incluindo `menu.unity`. Os arquivos de código C# não estão nesta versão e a lista de cenas em Build Settings está vazia. É possível inspecionar os cenários no editor. Para recuperar o comportamento completo, restaure os scripts originais com seus arquivos `.meta` e confira as referências nos componentes. Antes de gerar uma build, adicione as cenas em File → Build Settings na ordem usada pelo projeto.
+
+## Mecânicas do projeto original
 
 - Movimentação do personagem
 - Sistema de colisão
@@ -33,13 +37,12 @@ git clone https://github.com/VitorHens/jogo-2d-unity.git
 
 3. Abra a pasta do projeto pela Unity.
 4. Aguarde a importação dos assets.
-5. Abra uma das cenas disponíveis em `Assets/`.
-6. Clique em **Play** para executar o jogo.
+5. Abra `Assets/menu.unity` ou uma fase e confira as referências no Inspector antes de usar **Play**.
 
 ## 📁 Estrutura principal
 
 ```text
-├── Assets/           # Cenas, scripts, sprites, animações e outros recursos
+├── Assets/           # Cenas, sprites, animações e outros recursos
 ├── ProjectSettings/  # Configurações do projeto Unity
 ├── .gitignore        # Arquivos gerados localmente que não devem ser versionados
 └── README.md

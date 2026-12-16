@@ -5,6 +5,14 @@ TagManager:
   serializedVersion: 2
   tags:
   - obs1
+  - start
+  - settings
+  - quit
+  - voltar
+  - caverna
+  - caverna1
+  - caste
+  - flore
   layers:
   - Default
   - TransparentFX

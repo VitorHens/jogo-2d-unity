@@ -4,4 +4,22 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/menu.unity
+    guid: b5351b4b9a473c746be57e335dfe01ea
+  - enabled: 1
+    path: Assets/projeto segundo bi.unity
+    guid: 700e8fedb1916a845940f169c2ca979e
+  - enabled: 1
+    path: Assets/FlorestaInimgos.unity
+    guid: 0bf1ab3be70082b4ca94a168b4c9b08e
+  - enabled: 1
+    path: Assets/Boss01.unity
+    guid: 129442a96f322fd4693773d5fa019f63
+  - enabled: 1
+    path: Assets/Boss02.unity
+    guid: 92b9ee542478cf748b4ef9a0988a9a34
+  - enabled: 1
+    path: Assets/Boss03.unity
+    guid: 9b18c4affa7221045b7a122313a16721

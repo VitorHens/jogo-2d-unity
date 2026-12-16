@@ -1,0 +1,17 @@
+Jogo 2D | Reconstrução de trabalho para Unity 2017.4.40f1
+
+Extraia o ZIP. Abra no Unity a pasta que contém Assets e ProjectSettings.
+Abra Assets/menu.unity e clique em Play. Enter inicia, Esc volta ao mapa ou sai para o menu.
+Use WASD ou setas e pressione E junto de um portal. Segure Espaço perto dos inimigos.
+Na floresta, aproxime-se do orbe para recuperar vida. Complete as quatro áreas.
+Sair encerra apenas o executável. O volume é salvo entre sessões.
+
+O projeto usa as seis cenas e os recursos da cópia de VitorHens/jogo-2d-unity.
+Os scripts em Assets/script são novos. Seis IDs vêm das cenas e do controlador de animação.
+Os nomes das classes e a lógica foram inferidos. Orbe é um componente adicional.
+Escolhas desta versão: movimento livre, sem bloqueio por obstáculos, câmera sobre o mapa,
+5 vidas, flore na floresta, caverna no Boss01, caverna1 no Boss02, caste no Boss03.
+Os chefes usam o objeto Idle de cada arena. O contato reduz a vida e a ação próxima usa distância.
+As fases concluídas ficam registradas até voltar ao menu. Não há salvamento de progresso.
+O comportamento original das animações e dos scripts não pôde ser recuperado.
+Os scripts foram compilados com referências 2017.4.40. A jogabilidade ainda não foi testada no editor.
